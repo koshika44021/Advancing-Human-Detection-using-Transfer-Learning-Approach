@@ -1,0 +1,19 @@
+# Project dependencies for yolo_flask
+# Core web framework
+Flask>=2.0
+
+# YOLO / vision
+ultralytics>=8.0
+torch>=1.13
+torchvision>=0.14
+
+# Scientific / image processing
+numpy>=1.21
+opencv-python>=4.5
+Pillow>=9.0
+matplotlib>=3.5
+
+# Note:
+# - `ultralytics` provides the YOLO inference API used in `app.py` (imported as `from ultralytics import YOLO`).
+# - `torch` is required to load the `.pt` model file (`trained_model.pt`).
+# - If you plan to run this on GPU, install the appropriate CUDA build of torch from https://pytorch.org/.
